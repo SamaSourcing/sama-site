@@ -84,7 +84,7 @@ def check(base: str) -> int:
     for f in targets():
         text = f.read_text(encoding='utf-8')
         found = set(re.findall(r'https?://[^\s"\'<>)]+', text))
-        exempt = ('wa.me', 'calendly.com', 'schema.org', 'sitemaps.org', 'w3.org', 'TON-PSEUDO')
+        exempt = ('wa.me', 'api.whatsapp.com', 'calendly.com', 'schema.org', 'sitemaps.org', 'w3.org', 'TON-PSEUDO')
         others = sorted({u for u in found if u.startswith('http') and not u.startswith(base)
                          and not any(e in u for e in exempt)})
         if others:

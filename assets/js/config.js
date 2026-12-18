@@ -102,10 +102,10 @@
     return String(CONFIG.contact.whatsapp.e164).replace(/[^\d]/g, '');
   };
 
-  /** Lien wa.me avec message pré-rempli (toujours encodé). */
+  /** Lien WhatsApp web officiel avec message pré-rempli (toujours encodé). */
   var waUrl = function (text) {
-    var base = 'https://wa.me/' + digits();
-    return text ? base + '?text=' + encodeURIComponent(text) : base;
+    var base = 'https://api.whatsapp.com/send?phone=' + digits();
+    return text ? base + '&text=' + encodeURIComponent(text) : base;
   };
 
   var DEFAULT_WA_TEXT = 'Bonjour Sama Sourcing, je veux préparer un achat en Chine.';
