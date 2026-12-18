@@ -5,7 +5,7 @@
 
    Après une modification de fichier, incrémente VERSION pour forcer la mise à jour.
 */
-var VERSION = 'sama-2026-11-21f';
+var VERSION = 'sama-2026-12-18';
 var CORE = [
   './',
   'index.html',
@@ -36,6 +36,8 @@ var CORE = [
   'assets/img/favicon.svg',
   'assets/img/hero-800.webp',
   'assets/img/hero-1600.webp',
+  'assets/img/portrait-800.webp',
+  'assets/img/portrait-1600.webp',
   'assets/img/og.jpg',
   'assets/img/og-transport.jpg',
   'manifest.webmanifest'
